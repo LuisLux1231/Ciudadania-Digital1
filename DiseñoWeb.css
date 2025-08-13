@@ -1,0 +1,120 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Barrio&family=Lavishly+Yours&family=Limelight&family=Lugrasimo&family=Monoton&family=New+Rocker&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
+
+body{
+    background-image: url(img/fo.webp);
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;     
+    align-content: center;
+    align-items: center;
+    text-align: center;
+}
+#cubo{
+    color: white;
+    background-color: rgb(159, 167, 168);
+    border-color: black;
+    margin: 250px;
+	margin-top: 80px;
+	padding: 50px;
+	border-radius: 60px;
+}
+.viñetas{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    align-items: flex-end;
+}
+.Yo{
+    font-size: 500px;
+    margin: 5pxs;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+#boton{
+    width: 500px;
+    height: 50px;
+    border-radius: 20px;
+}
+#SeccionCubo{
+    display: none;
+}
+#Casa{
+    display: block;
+}
+table, tr, td, th{
+    border: 2px solid black;
+	border-collapse: collapse;
+    width: 600px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+.tabla{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+th{
+    background-color: rgb(252, 205, 143);
+}
+.imagen{
+    width: 300px;
+}
+.Apps{
+    text-align: left
+}
+
+#boton{
+    font-family: "Lugrasimo", cursive;
+    cursor: pointer;
+    background-color: rgb(252, 205, 143) 
+}
+img{
+    padding-right: 20px;
+    border-radius: 30px;
+    width: 580px
+}
+.meet{
+    width: 560px;
+}
+.enlaces{
+    width: 400px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 20px;
+    display: flex;
+    text-decoration: none;
+    margin: 0 auto;
+    justify-content: center;
+    font-size: 25px;
+    background-color: antiquewhite;
+    font-family: "Lugrasimo", cursive;
+}
+a{
+    text-decoration: none;
+}
+#BotonPDF{
+    width: 100px;
+    padding: 15px;
+    margin-top: 10px;
+    font-family: "Lugrasimo", cursive;
+}
+h1{
+    color: white;
+    font-family: "Monoton", sans-serif;
+}
+h2, h3, h4{
+     font-family: "Limelight", sans-serif;
+}
+h5, h6{
+    font-family: "New Rocker", system-ui;
+}
+p{
+    font-family: "Newsreader", serif;
+}
+th{
+     font-family: "New Rocker", system-ui;
+}
+td{
+    font-family: "Newsreader", serif;
+}
